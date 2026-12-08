@@ -40,5 +40,5 @@ export const useGameStore = create<GameStore>((set) => ({
   recordResult: (result) =>
     set((state) => ({ results: [...state.results, result], player: { ...state.player, streak: state.player.streak + 1 } })),
   unlockTier: () =>
-    set((state) => ({ player: { ...state.player, tier: Math.min(3, (state.player.tier + 1) as PlayerState['tier']) } })),
+    set((state) => ({ player: { ...state.player, tier: Math.min(3, state.player.tier + 1) as PlayerState['tier'] } })),
 }))

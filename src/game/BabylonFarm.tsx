@@ -190,7 +190,7 @@ export default function BabylonFarm() {
     const chickenEntity: AnimalEntity = { id: "chicken", name: "Chicken", soundUrl: oinkBeerAudio }
 
     const drawSpeechBubble = (texture: DynamicTexture, text: string) => {
-      const ctx = texture.getContext()
+      const ctx = texture.getContext() as CanvasRenderingContext2D
       const size = texture.getSize()
       const width = size.width
       const height = size.height
